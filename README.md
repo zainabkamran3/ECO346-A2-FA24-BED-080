@@ -65,5 +65,4 @@ _[Write here]_
 - Standard deviation of log GDP per capita across my six countries: **0.82 in 1950, 1.05 in 2022** (sample standard deviation, n - 1)
 - All 141 countries: 0.94 in 1950, 1.27 in 2022
 
-**Written answer:**
-_[Write here]_
+
