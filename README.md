@@ -25,8 +25,7 @@ World ranks out of 137 (1 = highest):
 | Poland | 33 | 32 | 33 |
 | Pakistan | 116 | 117 | 128 |
 
-**Written answer:**
-_[Write here]_
+
 
 ---
 
@@ -37,8 +36,7 @@ _[Write here]_
 
 Least correlated indicator: **women's labour force participation (lfp_female)**. Its mean absolute Spearman correlation with the other seven is 0.04; the next lowest is urban population at 0.56.
 
-**Written answer:**
-_[Write here]_
+_
 
 ---
 
@@ -49,8 +47,7 @@ _[Write here]_
 - Base year: **1950**
 - Average annual growth rate of GDP per capita, 1950 to 2022: **3.77%**
 
-**Written answer:**
-_[Write here]_
+
 
 ---
 
